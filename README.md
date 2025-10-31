@@ -113,6 +113,4 @@ Performed using **Pandas, Numpy** in `dubai_housing_cleaning.ipynb`:
 This project was developed as part of **LabMentix Internship – Week 2**.  
 It demonstrates end-to-end workflow: **Python preprocessing → Power BI dashboarding → Business Insights → Presentation & Video**.  
 
----
 
-### ❤️ Made by *Yashvi Verma*  
